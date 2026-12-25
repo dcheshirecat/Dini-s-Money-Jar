@@ -2,22 +2,17 @@
   "expo": {
     "name": "Dini's Money Jar",
     "slug": "dinis-money-jar",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#24134D"
-    },
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/icon.png",
-        "backgroundColor": "#FFF3B8"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#4A2C8F"
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.diniadini101.dinismoneyjar"
@@ -30,6 +25,18 @@
         "projectId": "2a5c1f83-bc23-4577-a1ac-cc819b049078"
       }
     },
-    "owner": "diniadini101"
+    "owner": "diniadini101",
+    "backgroundColor": "#2B1655",
+    "plugins": [
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "backgroundColor": "#2B1655"
+        }
+      ]
+    ]
   }
 }
